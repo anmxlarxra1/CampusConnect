@@ -1,0 +1,27 @@
+# ── Secrets (never commit) ─────────────────────────────
+Config/Secrets.xcconfig
+*.env
+.env*
+*.pem
+*.p12
+*.mobileprovision
+
+# ── Xcode / build output ───────────────────────────────
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.ipa
+*.dSYM
+*.dSYM.zip
+.swiftpm/
+.build/
+
+# ── Supabase CLI local state (contains linked project info) ──
+supabase/.temp/
+supabase/.branches/
+
+# ── OS / editor ────────────────────────────────────────
+.DS_Store
+*.swp

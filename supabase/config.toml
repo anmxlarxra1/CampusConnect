@@ -1,0 +1,36 @@
+# Supabase CLI configuration for CampusConnect.
+# Used by `supabase link` / `supabase db push` (remote) and `supabase start` (local, needs Docker).
+# Values here are NOT secrets. Never put keys or passwords in this file.
+
+project_id = "CampusConnect"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 17
+
+[db.seed]
+enabled = false
+
+[storage]
+enabled = true
+file_size_limit = "5MiB"
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:3000"
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+minimum_password_length = 8
+password_requirements = "letters_digits"
+
+[auth.email]
+enabled = true
+# Off so students can sign in right after registering (demo-friendly).
+# Turn on for production, then the app shows "check your inbox".
+enable_confirmations = false

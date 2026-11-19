@@ -1,0 +1,10 @@
+// CampusConnect build configuration (committed).
+//
+// Supabase credentials live in Config/Secrets.xcconfig, which is git-ignored.
+// Copy Secrets.example.xcconfig -> Secrets.xcconfig and fill in your project URL + anon key.
+// If the values are empty, the app runs in clearly-labelled local Demo Mode.
+
+SUPABASE_URL =
+SUPABASE_ANON_KEY =
+
+#include? "Secrets.xcconfig"
